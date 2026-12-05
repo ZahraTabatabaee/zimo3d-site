@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340">
+  <title>آباژور قارچی زیمو</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .light {animation:light 5s ease-in-out infinite}
+      .pull {transform-origin:327px 190px;animation:swing 5s ease-in-out infinite}
+      @keyframes light {0%,100%{opacity:.18}35%,70%{opacity:1}}
+      @keyframes swing {0%,80%,100%{transform:rotate(-4deg)}40%{transform:rotate(5deg)}}
+    }
+  </style>
+  <rect width="520" height="340" fill="#e1f3fa"/>
+  <ellipse cx="264" cy="282" rx="88" ry="7" fill="#c6e5f1"/>
+  <g stroke="#313c45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g class="light" fill="none" stroke="#688da1" stroke-width="3">
+      <path d="m145 165-19 4m28 20-15 12m228-38 20 4m-28 22 17 12"/>
+    </g>
+    <g class="pull"><path d="M327 183v42" fill="none"/><circle cx="327" cy="229" r="4.5" fill="#edce78"/></g>
+    <path d="M230 177h60l13 94q-42 17-86 0z" fill="#b9a2d4"/>
+    <g stroke="#84709b" stroke-width="1.7" fill="none"><path d="m239 185-8 85m19-82-3 85m14-84v85m10-86 4 84m6-86 9 84"/></g>
+    <path d="M155 175c3-66 48-118 105-118s103 50 106 118c-26 23-181 25-211 0z" fill="#cab7e4"/>
+    <g fill="none" stroke="#9984b2" stroke-width="2">
+      <path d="M249 59c-38 13-65 61-72 121m75-120c-28 22-48 65-52 124m55-124c-18 25-28 71-29 126m32-125c-5 33-7 74-6 126m10-126c10 31 16 73 16 125m-13-126c25 27 38 68 39 124m-36-124c36 22 59 64 63 121m-59-120c46 22 74 64 80 115"/>
+    </g>
+    <path d="M155 175c39 14 160 19 211 0-22 24-183 26-211 0z" fill="#f3e5b3"/>
+  </g>
+</svg>

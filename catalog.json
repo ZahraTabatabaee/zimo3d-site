@@ -1,0 +1,14 @@
+{
+  "categories": ["لوازم‌التحریر", "آباژور", "ساعت", "فیگور", "تزئینی"],
+  "paletteNote": "پالت نمایشی است. رنگ‌های قابل تولید را از زیمو بپرسید.",
+  "colors": [
+    {"name":"آبی آسمانی","hex":"#6dccf8"},{"name":"یاسی","hex":"#bd9cdb"},{"name":"مرجانی","hex":"#ed896d"},{"name":"کره‌ای","hex":"#efcf77"},{"name":"پسته‌ای","hex":"#a8cbaa"}
+  ],
+  "products": [
+    {"name":"آباژور قارچی","category":"آباژور","dimensions":null,"images":["assets/lamp.jpg","assets/lamp-above.jpg","assets/lamp-detail.jpg"],"demo":true},
+    {"name":"گلدان پیچک","category":"تزئینی","dimensions":null,"images":["assets/vase.jpg"],"demo":true},
+    {"name":"جامدادی شیاردار","category":"لوازم‌التحریر","dimensions":null,"images":["assets/cup.jpg"],"demo":true},
+    {"name":"ساعت گرد","category":"ساعت","dimensions":null,"images":["assets/clock.jpg"],"demo":true},
+    {"name":"خرگوش کوچولو","category":"فیگور","dimensions":null,"images":["assets/bunny.jpg"],"demo":true}
+  ]
+}
