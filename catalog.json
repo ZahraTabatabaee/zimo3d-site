@@ -1,5 +1,5 @@
 {
-  "categories": ["لوازم‌التحریر", "آباژور", "ساعت", "فیگور", "تزئینی"],
+  "categories": ["لوازم‌التحریر", "آباژور", "ساعت", "فیگور", "تزئینی", "فیجت"],
   "paletteNote": "پالت نمایشی است. رنگ‌های قابل تولید را از زیمو بپرسید.",
   "colors": [
     {"name":"آبی آسمانی","hex":"#6dccf8"},{"name":"یاسی","hex":"#bd9cdb"},{"name":"مرجانی","hex":"#ed896d"},{"name":"کره‌ای","hex":"#efcf77"},{"name":"پسته‌ای","hex":"#a8cbaa"}
@@ -10,6 +10,7 @@
     {"name":"جامدادی شیاردار","category":"لوازم‌التحریر","dimensions":null,"images":["assets/cup.jpg"],"demo":true},
     {"name":"ساعت گرد","category":"ساعت","dimensions":null,"images":["assets/clock.jpg"],"demo":true},
     {"name":"خرگوش کوچولو","category":"فیگور","dimensions":null,"images":["assets/bunny.jpg"],"demo":true},
-    {"name":"جامدادی دایناسور تی‌رکس","category":"لوازم‌التحریر","dimensions":"۱۶۶٫۶ × ۱۲۹٫۹ × ۱۶۱٫۴ میلی‌متر (طول × عرض × ارتفاع)","images":["assets/products/dinosaur-t-rex/01.webp","assets/products/dinosaur-t-rex/02.webp","assets/products/dinosaur-t-rex/03.webp","assets/products/dinosaur-t-rex/04.webp","assets/products/dinosaur-t-rex/05.webp","assets/products/dinosaur-t-rex/06.webp","assets/products/dinosaur-t-rex/07.webp","assets/products/dinosaur-t-rex/08.webp"],"demo":false}
+    {"name":"جامدادی دایناسور تی‌رکس","category":"لوازم‌التحریر","dimensions":"۱۶۶٫۶ × ۱۲۹٫۹ × ۱۶۱٫۴ میلی‌متر (طول × عرض × ارتفاع)","images":["assets/products/dinosaur-t-rex/01.webp","assets/products/dinosaur-t-rex/02.webp","assets/products/dinosaur-t-rex/03.webp","assets/products/dinosaur-t-rex/04.webp","assets/products/dinosaur-t-rex/05.webp","assets/products/dinosaur-t-rex/06.webp","assets/products/dinosaur-t-rex/07.webp","assets/products/dinosaur-t-rex/08.webp"],"demo":false},
+    {"name":"مکعب فیجت لبه‌زاویه‌دار","category":"فیجت","dimensions":null,"images":["assets/products/angled-fidget-cube/01.webp","assets/products/angled-fidget-cube/02.webp","assets/products/angled-fidget-cube/03.webp","assets/products/angled-fidget-cube/04.webp"],"demo":false}
   ]
 }
