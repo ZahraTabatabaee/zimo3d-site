@@ -4,6 +4,30 @@ function element(tag, value) {
   if (value) node.textContent = value;
   return node;
 }
+const menuButton = document.querySelector('.menu-button');
+const navigation = byId('main-nav');
+
+function setMenuOpen(open) {
+  navigation.classList.toggle('open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? 'بستن منو' : 'باز کردن منو');
+}
+
+menuButton.addEventListener('click', () => {
+  setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
+});
+
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => setMenuOpen(false));
+});
+
+document.querySelector('.site-header').addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+    setMenuOpen(false);
+    menuButton.focus();
+  }
+});
+
 const detail = byId('detail');
 byId('close').onclick = () => detail.close();
 detail.addEventListener('click', event => {
@@ -63,28 +87,18 @@ function showProduct(product) {
   select(0);
   detail.showModal();
 }
-function renderPalette(data) {
-  byId('palette-note').textContent = data.paletteNote;
-  const colors = byId('colors');
-  const more = byId('more-colors');
-  const previewSize = 8;
-  for (const color of data.colors) {
-    const item = element('div');
-    const swatch = element('i');
-    swatch.style.backgroundColor = color.hex;
-    item.append(swatch, element('small', color.name));
-    colors.append(item);
+function renderPalette(colors) {
+  const swatches = byId('colors');
+  for (const { name, hex } of colors) {
+    const swatch = element('article');
+    swatch.className = 'swatch';
+    swatch.style.setProperty('--swatch-color', hex);
+
+    const label = element('div');
+    label.append(element('span', name));
+    swatch.append(label);
+    swatches.append(swatch);
   }
-  function expand(open) {
-    Array.from(colors.children).forEach((item, index) => {
-      item.hidden = !open && index >= previewSize;
-    });
-    more.setAttribute('aria-expanded', String(open));
-    more.textContent = open ? 'نمایش کمتر' : 'دیدن همه‌ی ' + data.colors.length.toLocaleString('fa') + ' رنگ';
-  }
-  more.hidden = data.colors.length <= previewSize;
-  expand(false);
-  more.onclick = () => expand(more.getAttribute('aria-expanded') !== 'true');
 }
 
 function renderProducts(products) {
@@ -107,7 +121,7 @@ async function load() {
   const response = await fetch('catalog.json', { cache: 'no-cache' });
   if (!response.ok) throw Error();
   const data = await response.json();
-  renderPalette(data);
+  renderPalette(data.colors);
   const filters = byId('filters');
   for (const category of [null, ...data.categories]) {
     const button = element('button', category ?? 'همه');

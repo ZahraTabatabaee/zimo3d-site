@@ -1,8 +1,22 @@
 {
   "categories": ["لوازم‌التحریر", "آباژور", "ساعت", "فیگور", "تزئینی", "فیجت"],
-  "paletteNote": "پالت نمایشی است. رنگ‌های قابل تولید را از زیمو بپرسید.",
   "colors": [
-    {"name":"آبی آسمانی","hex":"#6dccf8"},{"name":"یاسی","hex":"#bd9cdb"},{"name":"مرجانی","hex":"#ed896d"},{"name":"کره‌ای","hex":"#efcf77"},{"name":"پسته‌ای","hex":"#a8cbaa"}
+    {"name":"سبز ماچا","hex":"#a9e0bf"},
+    {"name":"سبز","hex":"#079749"},
+    {"name":"آبی آسمانی","hex":"#5bbbb6"},
+    {"name":"آبی","hex":"#2d49b6"},
+    {"name":"یاسی","hex":"#a8afe2"},
+    {"name":"صورتی","hex":"#e99caf"},
+    {"name":"نارنجی","hex":"#ff7900"},
+    {"name":"قهوه‌ای چوب","hex":"#b37b4d"},
+    {"name":"قرمز","hex":"#f51710"},
+    {"name":"زرد","hex":"#fff800"},
+    {"name":"سفید","hex":"#fbfbfb"},
+    {"name":"مشکی","hex":"#000"},
+    {"name":"نقره‌ای","hex":"#969da8"},
+    {"name":"خاکستری","hex":"#535e65"},
+    {"name":"آبی تیره","hex":"#074587"},
+    {"name":"قهوه‌ای تیره","hex":"#5b361b"}
   ],
   "products": [
     {"name":"آباژور قارچی","category":"آباژور","dimensions":null,"images":["assets/lamp.jpg","assets/lamp-above.jpg","assets/lamp-detail.jpg"],"demo":true},
