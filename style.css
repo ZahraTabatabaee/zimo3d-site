@@ -45,6 +45,12 @@
 /* Header, contact, and palette from the previous Zimo site. */
 .site-header { height:86px; max-width:none; position:sticky; z-index:20; top:0; padding:0 max(42px, calc((100vw - 1196px) / 2)); margin:auto; display:flex; align-items:center; justify-content:space-between; background:#69c8ee; }
 .brand { display:inline-flex; align-items:center; }
+.site-header .brand img {
+  display: block;
+  width: 132px;
+  max-width: 100%;
+  height: auto;
+}
 .main-nav { display:flex; gap:10px; align-items:center; font-size:14px; font-weight:600; }
 .main-nav a:not(.nav-cta) { padding:7px 11px; border-radius:99px; transition:color .2s; }
 .main-nav a:not(.nav-cta):hover { color:#ffe34d; }
