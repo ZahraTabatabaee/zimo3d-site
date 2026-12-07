@@ -1,31 +1,261 @@
 {
-  "categories": ["لوازم‌التحریر", "آباژور", "ساعت", "فیگور", "تزئینی", "فیجت"],
+  "categories": [
+    "لوازم‌التحریر",
+    "آباژور",
+    "ساعت",
+    "فیگور",
+    "تزئینی",
+    "فیجت"
+  ],
   "colors": [
-    {"name":"سبز ماچا","hex":"#a9e0bf"},
-    {"name":"سبز","hex":"#079749"},
-    {"name":"آبی آسمانی","hex":"#5bbbb6"},
-    {"name":"آبی","hex":"#2d49b6"},
-    {"name":"یاسی","hex":"#a8afe2"},
-    {"name":"صورتی","hex":"#e99caf"},
-    {"name":"نارنجی","hex":"#ff7900"},
-    {"name":"قهوه‌ای چوب","hex":"#b37b4d"},
-    {"name":"قرمز","hex":"#f51710"},
-    {"name":"زرد","hex":"#fff800"},
-    {"name":"سفید","hex":"#fbfbfb"},
-    {"name":"مشکی","hex":"#000"},
-    {"name":"نقره‌ای","hex":"#969da8"},
-    {"name":"خاکستری","hex":"#535e65"},
-    {"name":"آبی تیره","hex":"#074587"},
-    {"name":"قهوه‌ای تیره","hex":"#5b361b"}
+    {
+      "name": "سبز ماچا",
+      "hex": "#a9e0bf"
+    },
+    {
+      "name": "سبز",
+      "hex": "#079749"
+    },
+    {
+      "name": "آبی آسمانی",
+      "hex": "#5bbbb6"
+    },
+    {
+      "name": "آبی",
+      "hex": "#2d49b6"
+    },
+    {
+      "name": "یاسی",
+      "hex": "#a8afe2"
+    },
+    {
+      "name": "صورتی",
+      "hex": "#e99caf"
+    },
+    {
+      "name": "نارنجی",
+      "hex": "#ff7900"
+    },
+    {
+      "name": "قهوه‌ای چوب",
+      "hex": "#b37b4d"
+    },
+    {
+      "name": "قرمز",
+      "hex": "#f51710"
+    },
+    {
+      "name": "زرد",
+      "hex": "#fff800"
+    },
+    {
+      "name": "سفید",
+      "hex": "#fbfbfb"
+    },
+    {
+      "name": "مشکی",
+      "hex": "#000"
+    },
+    {
+      "name": "نقره‌ای",
+      "hex": "#969da8"
+    },
+    {
+      "name": "خاکستری",
+      "hex": "#535e65"
+    },
+    {
+      "name": "آبی تیره",
+      "hex": "#074587"
+    },
+    {
+      "name": "قهوه‌ای تیره",
+      "hex": "#5b361b"
+    }
   ],
   "products": [
-    {"name":"آباژور قارچی","category":"آباژور","dimensions":null,"images":["assets/lamp.jpg","assets/lamp-above.jpg","assets/lamp-detail.jpg"],"demo":true},
-    {"name":"گلدان پیچک","category":"تزئینی","dimensions":null,"images":["assets/vase.jpg"],"demo":true},
-    {"name":"جامدادی شیاردار","category":"لوازم‌التحریر","dimensions":null,"images":["assets/cup.jpg"],"demo":true},
-    {"name":"ساعت گرد","category":"ساعت","dimensions":null,"images":["assets/clock.jpg"],"demo":true},
-    {"name":"خرگوش کوچولو","category":"فیگور","dimensions":null,"images":["assets/bunny.jpg"],"demo":true},
-    {"name":"جامدادی دایناسور تی‌رکس","category":"لوازم‌التحریر","dimensions":"۱۶۶٫۶ × ۱۲۹٫۹ × ۱۶۱٫۴ میلی‌متر (طول × عرض × ارتفاع)","images":["assets/products/dinosaur-t-rex/01.webp","assets/products/dinosaur-t-rex/02.webp","assets/products/dinosaur-t-rex/03.webp","assets/products/dinosaur-t-rex/04.webp","assets/products/dinosaur-t-rex/05.webp","assets/products/dinosaur-t-rex/06.webp","assets/products/dinosaur-t-rex/07.webp","assets/products/dinosaur-t-rex/08.webp"],"demo":false},
-    {"name":"مکعب فیجت لبه‌زاویه‌دار","category":"فیجت","dimensions":null,"images":["assets/products/angled-fidget-cube/01.webp","assets/products/angled-fidget-cube/02.webp","assets/products/angled-fidget-cube/03.webp","assets/products/angled-fidget-cube/04.webp"],"demo":false},
-    {"name":"جامدادی اردک","category":"لوازم‌التحریر","dimensions":"۱۴۵٫۳ × ۹۰٫۹ × ۱۰۳٫۶ میلی‌متر (طول × عرض × ارتفاع)","images":["assets/products/goofy-duck/01.webp"],"demo":false}
+    {
+      "name": "آباژور قارچی",
+      "category": "آباژور",
+      "dimensions": null,
+      "images": [
+        "assets/lamp.jpg",
+        "assets/lamp-above.jpg",
+        "assets/lamp-detail.jpg"
+      ],
+      "demo": true
+    },
+    {
+      "name": "گلدان پیچک",
+      "category": "تزئینی",
+      "dimensions": null,
+      "images": [
+        "assets/vase.jpg"
+      ],
+      "demo": true
+    },
+    {
+      "name": "جامدادی شیاردار",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "assets/cup.jpg"
+      ],
+      "demo": true
+    },
+    {
+      "name": "ساعت گرد",
+      "category": "ساعت",
+      "dimensions": null,
+      "images": [
+        "assets/clock.jpg"
+      ],
+      "demo": true
+    },
+    {
+      "name": "خرگوش کوچولو",
+      "category": "فیگور",
+      "dimensions": null,
+      "images": [
+        "assets/bunny.jpg"
+      ],
+      "demo": true
+    },
+    {
+      "name": "جامدادی دایناسور تی‌رکس",
+      "category": "لوازم‌التحریر",
+      "dimensions": "۱۶۶٫۶ × ۱۲۹٫۹ × ۱۶۱٫۴ میلی‌متر (طول × عرض × ارتفاع)",
+      "images": [
+        "assets/products/dinosaur-t-rex/01.webp",
+        "assets/products/dinosaur-t-rex/02.webp",
+        "assets/products/dinosaur-t-rex/03.webp",
+        "assets/products/dinosaur-t-rex/04.webp",
+        "assets/products/dinosaur-t-rex/05.webp",
+        "assets/products/dinosaur-t-rex/06.webp",
+        "assets/products/dinosaur-t-rex/07.webp",
+        "assets/products/dinosaur-t-rex/08.webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "مکعب فیجت لبه‌زاویه‌دار",
+      "category": "فیجت",
+      "dimensions": null,
+      "images": [
+        "assets/products/angled-fidget-cube/01.webp",
+        "assets/products/angled-fidget-cube/02.webp",
+        "assets/products/angled-fidget-cube/03.webp",
+        "assets/products/angled-fidget-cube/04.webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی اردک",
+      "category": "لوازم‌التحریر",
+      "dimensions": "۱۴۵٫۳ × ۹۰٫۹ × ۱۰۳٫۶ میلی‌متر (طول × عرض × ارتفاع)",
+      "images": [
+        "assets/products/goofy-duck/01.webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی آجر",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/USa5aefcfa86cfe4/design/18e6e299907ae765.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی پاکت کاغذی",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US33d72165fabb77/design/d65160dfdb058195.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی پوکبال",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US6b38977b4c0c5d/design/2025-09-10_827c03a4ce74b8.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی پیکاچو",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US13694398bb4d99/design/2025-07-24_5e76365d6f8028.jpg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی لاستیکی",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US1571ee3d4dc520/design/00c485ee48804594.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی رومیزی",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/USac1fc331e84677/design/2024-04-09_3aedadcb26d32.jpeg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی شیاردار رومیزی",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/UScc1544d4e05ec2/design/2025-11-02_51890489f58558.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی تراش",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US9ed95f3a267465/design/2024-01-20_b40b8a31887da.jpg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی هیولا",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US473caff17ba01f/design/8191fe334541f13a.jpg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی گربه",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/USa5804045ab0551/design/a490fbfc8c4cc21e.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جامدادی خرچنگ",
+      "category": "لوازم‌التحریر",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-12_c374eca06b8ac8.jpeg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    }
   ]
 }
