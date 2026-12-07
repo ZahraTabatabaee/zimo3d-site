@@ -1,0 +1,44 @@
+name: Sync Catalog from Google Drive
+
+on:
+  schedule:
+    # Minimum interval supported by GitHub Actions (every 5 minutes)
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install --no-cache-dir pillow
+
+      - name: Sync products from Google Drive
+        run: python scripts/sync_drive.py
+
+      - name: Commit and push changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add catalog.json assets/products
+            git commit -m "Sync catalog from Google Drive"
+            git push
+          else
+            echo "No changes detected."
+          fi
