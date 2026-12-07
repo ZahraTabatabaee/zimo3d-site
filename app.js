@@ -145,16 +145,6 @@ async function load() {
   const data = await response.json();
   renderPalette(data.colors);
   const filters = byId('filters');
-  const copyWrap = element('div');
-  copyWrap.style.cssText = 'display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-8px 0 24px';
-  const copyButton = element('button', 'کپی لینک دسته');
-  copyButton.type = 'button';
-  copyButton.style.cssText = 'border:1px solid var(--line);border-radius:100px;padding:.35em 1em;min-height:44px;background:transparent';
-  const copyStatus = element('span');
-  copyStatus.setAttribute('role', 'status');
-  copyWrap.append(copyButton, copyStatus);
-  filters.after(copyWrap);
-
   const filterButtons = new Map();
   function categoryFromUrl() {
     const value = new URL(location.href).searchParams.get('category');
@@ -164,7 +154,6 @@ async function load() {
     for (const [value, button] of filterButtons) {
       button.setAttribute('aria-pressed', String(value === category));
     }
-    copyStatus.textContent = '';
     renderProducts(category === null ? data.products : data.products.filter(p => p.category === category));
   }
   function categoryUrl(category) {
@@ -185,15 +174,6 @@ async function load() {
     filterButtons.set(category, button);
     filters.append(button);
   }
-  copyButton.onclick = async () => {
-    const url = categoryUrl(categoryFromUrl()).href;
-    try {
-      await navigator.clipboard.writeText(url);
-      copyStatus.textContent = 'لینک کپی شد';
-    } catch {
-      copyStatus.textContent = 'لینک را از نوار آدرس مرورگر کپی کن.';
-    }
-  };
   window.addEventListener('popstate', () => applyCategory(categoryFromUrl()));
   applyCategory(categoryFromUrl());
 }
