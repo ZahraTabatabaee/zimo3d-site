@@ -75,53 +75,6 @@
   ],
   "products": [
     {
-      "name": "آباژور قارچی",
-      "category": "آباژور",
-      "dimensions": null,
-      "images": [
-        "assets/lamp.jpg",
-        "assets/lamp-above.jpg",
-        "assets/lamp-detail.jpg"
-      ],
-      "demo": true
-    },
-    {
-      "name": "گلدان پیچک",
-      "category": "تزئینی",
-      "dimensions": null,
-      "images": [
-        "assets/vase.jpg"
-      ],
-      "demo": true
-    },
-    {
-      "name": "جامدادی شیاردار",
-      "category": "لوازم‌التحریر",
-      "dimensions": null,
-      "images": [
-        "assets/cup.jpg"
-      ],
-      "demo": true
-    },
-    {
-      "name": "ساعت گرد",
-      "category": "ساعت",
-      "dimensions": null,
-      "images": [
-        "assets/clock.jpg"
-      ],
-      "demo": true
-    },
-    {
-      "name": "خرگوش کوچولو",
-      "category": "فیگور",
-      "dimensions": null,
-      "images": [
-        "assets/bunny.jpg"
-      ],
-      "demo": true
-    },
-    {
       "name": "جامدادی دایناسور تی‌رکس",
       "category": "لوازم‌التحریر",
       "dimensions": "۱۶۶٫۶ × ۱۲۹٫۹ × ۱۶۱٫۴ میلی‌متر (طول × عرض × ارتفاع)",
