@@ -101,20 +101,42 @@ function renderPalette(colors) {
   }
 }
 
+const PRODUCTS_PER_PAGE = 8;
+const moreWrap = element('div');
+moreWrap.style.textAlign = 'center';
+const moreButton = element('button', 'نمایش بیشتر');
+moreButton.type = 'button';
+moreButton.className = 'button';
+moreButton.setAttribute('aria-controls', 'grid');
+moreWrap.append(moreButton);
+byId('grid').after(moreWrap);
+
 function renderProducts(products) {
-  byId('grid').replaceChildren();
+  const grid = byId('grid');
+  grid.replaceChildren();
   byId('status').textContent = products.length ? '' : 'هنوز محصولی در این دسته ثبت نشده.';
-  for (const product of products) {
-    const card = element('button');
-    card.className = 'card';
-    const img = element('img');
-    img.src = product.images[0];
-    img.alt = '';
-    img.loading = 'lazy';
-    card.append(img, element('small', product.category + (product.demo ? ' · طرح نمونه' : '')), element('strong', product.name));
-    card.onclick = () => showProduct(product);
-    byId('grid').append(card);
+  let shown = 0;
+  function showNext() {
+    const firstNewIndex = shown;
+    const next = products.slice(shown, shown + PRODUCTS_PER_PAGE);
+    for (const product of next) {
+      const card = element('button');
+      card.type = 'button';
+      card.className = 'card';
+      const img = element('img');
+      img.src = product.images[0];
+      img.alt = '';
+      img.loading = 'lazy';
+      card.append(img, element('small', product.category + (product.demo ? ' · طرح نمونه' : '')), element('strong', product.name));
+      card.onclick = () => showProduct(product);
+      grid.append(card);
+    }
+    shown += next.length;
+    moreWrap.hidden = shown >= products.length;
+    if (firstNewIndex && moreWrap.hidden) grid.children[firstNewIndex]?.focus();
   }
+  moreButton.onclick = showNext;
+  showNext();
 }
 
 async function load() {
