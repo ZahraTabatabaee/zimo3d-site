@@ -129,7 +129,7 @@
   overflow: hidden;
   margin-block-end: var(--section-gap);
   padding: clamp(44px, 6vw, 68px) clamp(20px, 5vw, 56px);
-  border-radius: 220px 220px 10px 10px;
+  border-radius: 40px;
   color: var(--ink);
   background: #69c8ee;
   text-align: center;
@@ -140,7 +140,7 @@
 .socials > * { position:relative; z-index:1; }
 .socials .section-label { color:var(--ink); margin-bottom:8px; }
 .socials h2 { margin:0 0 28px; font-size:clamp(30px,3.6vw,48px); line-height:1.32; letter-spacing:-.05em; }
-.social-links { display:flex; max-width:760px; margin:auto; justify-content:center; flex-wrap:wrap; gap:12px; }
+.social-links { display:flex; max-width:880px; margin:auto; justify-content:center; flex-wrap:wrap; gap:12px; }
 .social-link { min-width:192px; padding:12px 40px 12px 20px; position:relative; display:flex; flex-direction:column; align-items:start; justify-content:center; gap:0; border-radius:99px; color:#fff; background:var(--ink); text-align:right; transition:transform .2s,background .2s,color .2s; }
 .social-link:hover { color:var(--ink); background:#ffe34d; transform:translateY(-4px); }
 .social-link span { font-size:17px; font-weight:700; }
@@ -180,9 +180,17 @@
   }
   .main-nav.open { display: flex; }
   .main-nav .nav-cta { justify-content: center; }
+  .hero .intro {
+    justify-items: center;
+    text-align: center;
+  }
+  .eyebrow { justify-content: center; }
+  .lead { margin-inline: auto; }
+  .catalog h2, #status { text-align: center; }
+  .filters { justify-content: center; }
   .socials {
     padding: 44px 20px 40px;
-    border-radius: 110px 110px 9px 9px;
+    border-radius: 40px;
   }
   .socials::before { top: 12px; right: 4px; width: 78px; height: 50px; }
   .socials::after { bottom: -56px; left: -18px; width: 154px; height: 88px; }
@@ -191,13 +199,19 @@
   .social-link { min-width: 0; width: 100%; }
   .palette {
     grid-template-columns: 1fr;
+    justify-items: center;
     gap: 24px;
   }
-  .palette-heading { position: static; }
+  .palette-heading {
+    position: static;
+    text-align: center;
+    justify-items: center;
+  }
   .palette-heading h2 { font-size: 31px; }
-  .palette-heading > p:last-child { font-size: 13px; }
+  .palette-heading > p:last-child { font-size: 13px; max-width: 22rem; }
   .color-swatches {
     width: min(100%, 18rem);
+    margin-inline: auto;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px 10px;
   }
