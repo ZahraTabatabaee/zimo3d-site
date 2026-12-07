@@ -5,7 +5,8 @@
     "ساعت",
     "فیگور",
     "تزئینی",
-    "فیجت"
+    "فیجت",
+    "GTA"
   ],
   "colors": [
     {
@@ -387,6 +388,96 @@
       "dimensions": null,
       "images": [
         "https://makerworld.bblmw.com/makerworld/model/USac1eedb578706c/design/2025-01-09_0f143b13a563b.jpg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "پایه دسته و هدست GTA 6",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US739a9ea1baf770/design/30953d14d778b372.jpeg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "پایه دسته پلی‌استیشن GTA 6",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US49ec297ae49d10/design/5c51237d7109ec44.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "مجموعه جاکلیدی GTA 6",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US64d18151f258d9/design/b3c389c124dbcd7b.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "جاکلیدی دیواری وایس سیتی",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US2d635a3666e00a/design/44fedd4192e5ce75.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "تابلو دیواری تحت تعقیب GTA 6",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/USd059aefd02fd51/design/90b73569327d773f.jpg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "تابلو دیواری Here We Go Again",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/USc59fd1bfd8bea2/design/f8b698f4e7f8f447.jpg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "نقشه سه‌بعدی GTA V",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US93bce2dc8aa005/design/422bc89648e51d7f.jpeg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "فیگور لوسیا و جیسون GTA 6",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US4c735d7219b557/design/964366325b163a24.png?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "آویز در مزاحم نشوید GTA 6",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/US2b5a45b4fc4e85/design/b360068ebb059abe.jpg?x-oss-process=image/resize,w_1000/format,webp"
+      ],
+      "demo": false
+    },
+    {
+      "name": "نقشه سه‌بعدی GTA VI",
+      "category": "GTA",
+      "dimensions": null,
+      "images": [
+        "https://makerworld.bblmw.com/makerworld/model/USa5ea4ba76996d8/design/44f2486f7df4dd10.png?x-oss-process=image/resize,w_1000/format,webp"
       ],
       "demo": false
     }
