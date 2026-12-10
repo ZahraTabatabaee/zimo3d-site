@@ -139,10 +139,42 @@ function renderProducts(products) {
   showNext();
 }
 
+function productKey(product) {
+  if (product.id) return String(product.id);
+  const first = (product.images && product.images[0]) || '';
+  const match = first.match(/assets\/products\/([^/]+)\//);
+  return match ? match[1] : product.name;
+}
+
+async function fetchOptionalJson(url, fallback) {
+  try {
+    const res = await fetch(url, { cache: 'no-cache' });
+    if (!res.ok) return fallback;
+    return await res.json();
+  } catch {
+    return fallback;
+  }
+}
+
 async function load() {
-  const response = await fetch('catalog.json', { cache: 'no-cache' });
+  const [response, hiddenList, customProducts] = await Promise.all([
+    fetch('catalog.json', { cache: 'no-cache' }),
+    fetchOptionalJson('hidden.json', []),
+    fetchOptionalJson('custom-products.json', []),
+  ]);
   if (!response.ok) throw Error();
   const data = await response.json();
+  const hiddenSet = new Set(Array.isArray(hiddenList) ? hiddenList : []);
+  const extra = Array.isArray(customProducts) ? customProducts : [];
+  const allProducts = [...data.products, ...extra].filter(
+    p => !hiddenSet.has(productKey(p)) && !hiddenSet.has(p.name)
+  );
+  const categories = [...data.categories];
+  for (const p of allProducts) {
+    if (p.category && !categories.includes(p.category)) categories.push(p.category);
+  }
+  data.products = allProducts;
+  data.categories = categories;
   renderPalette(data.colors);
   const filters = byId('filters');
   const filterButtons = new Map();
