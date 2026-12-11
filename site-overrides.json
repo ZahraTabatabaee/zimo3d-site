@@ -1,4 +1,8 @@
 {
-  "categories": [],
-  "productCategories": {}
+  "categories": [
+    "ساعت"
+  ],
+  "productCategories": {
+    "custom-P-149": "ساعت"
+  }
 }
