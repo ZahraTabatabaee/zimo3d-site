@@ -1,5 +1,16 @@
 [
   {
+    "id": "custom-1371",
+    "sheetProductId": "1371",
+    "name": "آرتور مورگان نشسته",
+    "category": "فیگور",
+    "dimensions": null,
+    "images": [
+      "assets/custom/1371/01.webp"
+    ],
+    "demo": false
+  },
+  {
     "id": "custom-P-149",
     "sheetProductId": "P-149",
     "name": "ساعت مکعبی",
