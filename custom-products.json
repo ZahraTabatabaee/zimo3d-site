@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "custom-P-149",
+    "sheetProductId": "P-149",
+    "name": "ساعت مکعبی",
+    "category": "لوازم‌التحریر",
+    "dimensions": "۱۰ سانت",
+    "images": [
+      "assets/custom/P-149/01.webp",
+      "assets/custom/P-149/02.webp"
+    ],
+    "demo": false
+  }
+]
