@@ -221,3 +221,23 @@ async function load() {
   applyCategory(categoryFromUrl());
 }
 load().catch(() => { byId('status').textContent = 'کاتالوگ بارگذاری نشد. صفحه را دوباره باز کنید.'; });
+
+void fetchOptionalJson('site-banner.json', null).then((banner) => {
+  if (!banner || typeof banner !== 'object') return;
+  if (typeof banner.title === 'string' && banner.title) byId('banner-title').textContent = banner.title;
+  if (typeof banner.accent === 'string') byId('banner-accent').textContent = banner.accent;
+  if (typeof banner.description === 'string' && banner.description) {
+    byId('banner-description').textContent = banner.description;
+  }
+  const image = byId('banner-image');
+  if (typeof banner.image !== 'string') return;
+  let source;
+  try { source = new URL(banner.image, location.href); } catch { return; }
+  if (source.protocol !== 'https:' || source.username || source.password) return;
+  const candidate = new Image();
+  candidate.onload = () => {
+    image.src = candidate.src;
+    if (typeof banner.alt === 'string') image.alt = banner.alt;
+  };
+  candidate.src = source.href;
+});
