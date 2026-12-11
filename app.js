@@ -157,19 +157,30 @@ async function fetchOptionalJson(url, fallback) {
 }
 
 async function load() {
-  const [response, hiddenList, customProducts] = await Promise.all([
+  const [response, hiddenList, customProducts, overridesRaw] = await Promise.all([
     fetch('catalog.json', { cache: 'no-cache' }),
     fetchOptionalJson('hidden.json', []),
     fetchOptionalJson('custom-products.json', []),
+    fetchOptionalJson('site-overrides.json', { categories: [], productCategories: {} }),
   ]);
   if (!response.ok) throw Error();
   const data = await response.json();
   const hiddenSet = new Set(Array.isArray(hiddenList) ? hiddenList : []);
   const extra = Array.isArray(customProducts) ? customProducts : [];
-  const allProducts = [...data.products, ...extra].filter(
-    p => !hiddenSet.has(productKey(p)) && !hiddenSet.has(p.name)
-  );
+  const overrides = overridesRaw && typeof overridesRaw === 'object' ? overridesRaw : {};
+  const categoryOverrides = overrides.productCategories && typeof overrides.productCategories === 'object' ? overrides.productCategories : {};
+  const extraCategories = Array.isArray(overrides.categories) ? overrides.categories : [];
+  const allProducts = [...data.products, ...extra]
+    .filter(p => !hiddenSet.has(productKey(p)) && !hiddenSet.has(p.name))
+    .map(p => {
+      const key = productKey(p);
+      const overrideCat = categoryOverrides[key] || categoryOverrides[p.name];
+      return overrideCat ? { ...p, category: overrideCat } : p;
+    });
   const categories = [...data.categories];
+  for (const c of extraCategories) {
+    if (c && !categories.includes(c)) categories.push(c);
+  }
   for (const p of allProducts) {
     if (p.category && !categories.includes(p.category)) categories.push(p.category);
   }
